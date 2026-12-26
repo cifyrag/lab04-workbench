@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+workbench.db
+*.db
+.DS_Store
+.idea/
+
+kb-vault-lr04/.obsidian/
+kb-vault-lr04/Inbox/
+chroma_data/

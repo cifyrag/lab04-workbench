@@ -1,0 +1,34 @@
+$ uv run pytest -v
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- ~/Desktop/LR04/lab04-workbench/.venv/bin/python
+rootdir: ~/Desktop/LR04/lab04-workbench
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 24 items
+
+tests/test_demo.py::test_demo_mode_runs_without_api_key PASSED           [  4%]
+tests/test_exporters.py::test_csv_has_one_row_per_threat_with_mitigation PASSED [  8%]
+tests/test_exporters.py::test_stride_matrix_element_by_category PASSED   [ 12%]
+tests/test_exporters.py::test_save_to_vault_never_overwrites PASSED      [ 16%]
+tests/test_exporters.py::test_save_outside_vault_is_rejected PASSED      [ 20%]
+tests/test_service.py::test_team_gets_knowledge_base_context PASSED      [ 25%]
+tests/test_service.py::test_ask_returns_verified_sources PASSED          [ 29%]
+tests/test_service.py::test_ask_flags_unverified_citation PASSED         [ 33%]
+tests/test_service.py::test_save_requires_confirmation_and_reviewer PASSED [ 37%]
+tests/test_service.py::test_rejected_request_cannot_be_saved PASSED      [ 41%]
+tests/test_service.py::test_report_citations_become_obsidian_links PASSED [ 45%]
+tests/test_service.py::test_model_error_is_logged_not_raised PASSED      [ 50%]
+tests/test_storage.py::test_history_summary_and_rating PASSED            [ 54%]
+tests/test_storage.py::test_history_rejects_bad_kind_and_rating PASSED   [ 58%]
+tests/test_sus.py::test_sus_score_bounds_and_example PASSED              [ 62%]
+tests/test_sus.py::test_sus_rejects_bad_answers PASSED                   [ 66%]
+tests/test_ui.py::test_three_tabs_and_no_errors PASSED                   [ 70%]
+tests/test_ui.py::test_chat_answer_with_obsidian_links PASSED            [ 75%]
+tests/test_ui.py::test_team_run_matrix_and_human_approval PASSED         [ 79%]
+tests/test_ui.py::test_run_limit_disables_team_button PASSED             [ 83%]
+tests/test_ui.py::test_missing_configuration_is_reported PASSED          [ 87%]
+tests/test_ui.py::test_empty_description_shows_warning PASSED            [ 91%]
+tests/test_ui.py::test_history_has_ukrainian_columns PASSED              [ 95%]
+tests/test_ui.py::test_model_error_shows_message_not_traceback PASSED    [100%]
+
+============================== 24 passed in 3.56s ==============================

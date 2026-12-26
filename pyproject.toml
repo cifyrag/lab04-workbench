@@ -1,0 +1,36 @@
+[project]
+name = "lab04-workbench"
+version = "1.0.2"
+description = "Security specialist workbench: Obsidian knowledge base + STRIDE agent team in Streamlit"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "google-adk>=2.15.1,<3.0.0",
+    "pandas>=3.1.1",
+    "python-dotenv>=1.2.4",
+    "python-frontmatter>=1.3.0",
+    "streamlit>=1.67.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "RUF"]
+ignore = ["E501"]
+allowed-confusables = ["А", "В", "Е", "І", "К", "М", "Н", "О", "Р", "С", "Т", "У", "Х", "а", "б", "е", "і", "о", "р", "с", "у", "х", "×"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/scripted.py" = ["RUF012"]
+"kb/*" = ["B905"]

@@ -1,0 +1,34 @@
+{
+  "empty_index_control": [
+    {
+      "kind": "ask",
+      "llm_calls": 3,
+      "tokens": 1327,
+      "seconds": 7.08,
+      "stop_reason": ""
+    },
+    {
+      "kind": "team",
+      "llm_calls": 5,
+      "tokens": 7408,
+      "seconds": 27.51,
+      "stop_reason": "approved"
+    }
+  ],
+  "with_index": [
+    {
+      "kind": "ask",
+      "llm_calls": 2,
+      "tokens": 2118,
+      "seconds": 17.99,
+      "stop_reason": ""
+    },
+    {
+      "kind": "team",
+      "llm_calls": null,
+      "tokens": null,
+      "seconds": null,
+      "stop_reason": "api_error"
+    }
+  ]
+}
